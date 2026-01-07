@@ -1,0 +1,15 @@
+{
+	"gebeurtenisId": "{{gebeurtenisId}}",
+	"berichtId": "{{berichtId}}",
+	"bestandsreferentie": "{{bestandsreferentie}}",
+	"stuurgegevens": [
+		{
+			"type": "VALIDATIE-HARD", 
+			"maxMeldingen": 10
+		},
+		{
+			"type": "VALIDATIE-ZACHT",
+			"maxMeldingen": 5
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+  "gebeurtenisId": "09069911",
+  "berichtId": "Valide Bericht Met Payload XML",
+  "berichtformaat": "XML",
+  "stuurgegevens": [
+    {
+      "type": "VALIDATIE-HARD",
+      "maxMeldingen": "10"
+    },
+    {
+      "type": "VALIDATIE-ZACHT",
+      "maxMeldingen": "5"
+    }
+  ],
+  "payload": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<n1:Schenkbelasting xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:n1=\"http://www.belastingdienst.nl/schemas/ASCHENK/2024/01\" Version=\"1.0\" xsi:schemaLocation=\"http://www.belastingdienst.nl/schemas/ASCHENK/2024/01 Schenk2024_20230828_4.1.1_v1.0.xsd\">\n\t<n1:Berichtgegevens>\n\t\t<n1:Belastingjaar>2024</n1:Belastingjaar>\n\t\t<n1:RelatienrSWO>aaaaaaaa</n1:RelatienrSWO>\n\t\t<n1:NaamApplicatie>a</n1:NaamApplicatie>\n\t\t<n1:VersieApplicatie>a</n1:VersieApplicatie>\n\t</n1:Berichtgegevens>\n\t<n1:Aangifte>\n\t\t<n1:Ondertekening>\n\t\t\t<n1:Datum>1957-08-13</n1:Datum>\n\t\t\t<n1:BSNRSIN>019216579</n1:BSNRSIN>\n\t\t\t<n1:Notarisnr>000000</n1:Notarisnr>\n\t\t\t<n1:Beconnr>000000</n1:Beconnr>\n\t\t\t<n1:NaamAangever>\n\t\t\t\t<n1:Achternaam>Jansen</n1:Achternaam>\n\t\t\t\t<n1:Voorvoegsel>a</n1:Voorvoegsel>\n\t\t\t\t<n1:Voorletters>a</n1:Voorletters>\n\t\t\t\t<n1:NaamInst>a</n1:NaamInst>\n\t\t\t</n1:NaamAangever>\n\t\t</n1:Ondertekening>\n\t\t<n1:Contact>\n\t\t\t<n1:EMail>    @ </n1:EMail>\n\t\t\t<n1:TelNr/>\n\t\t\t<n1:Contactpersoon>\n\t\t\t\t<n1:BSNRSIN>000000000</n1:BSNRSIN>\n\t\t\t\t<n1:Notarisnr>000000</n1:Notarisnr>\n\t\t\t\t<n1:Beconnummer>000000</n1:Beconnummer>\n\t\t\t\t<n1:NaamContactpersoon>\n\t\t\t\t\t<n1:Achternaam>a</n1:Achternaam>\n\t\t\t\t\t<n1:Voorvoegsel>a</n1:Voorvoegsel>\n\t\t\t\t\t<n1:Voorletters>a</n1:Voorletters>\n\t\t\t\t\t<n1:NaamInst>a</n1:NaamInst>\n\t\t\t\t</n1:NaamContactpersoon>\n\t\t\t</n1:Contactpersoon>\n\t\t\t<n1:CorrespondentieAdres>\n\t\t\t\t<n1:AdresBinnenland>\n\t\t\t\t\t<n1:Straatnaam>a</n1:Straatnaam>\n\t\t\t\t\t<n1:Huisnummer>0</n1:Huisnummer>\n\t\t\t\t\t<n1:Huisnummertoev>a</n1:Huisnummertoev>\n\t\t\t\t\t<n1:Huisletter>a</n1:Huisletter>\n\t\t\t\t\t<n1:Postcode>1000AA</n1:Postcode>\n\t\t\t\t\t<n1:Plaats>a</n1:Plaats>\n\t\t\t\t</n1:AdresBinnenland>\n\t\t\t</n1:CorrespondentieAdres>\n\t\t</n1:Contact>\n\t\t<n1:Begiftigde>\n\t\t\t<n1:BSNRSIN>000000000</n1:BSNRSIN>\n\t\t\t<n1:GebDatum>1957-08-13</n1:GebDatum>\n\t\t\t<n1:IndEerdereSchenking>true</n1:IndEerdereSchenking>\n\t\t\t<n1:NaamBegiftigde>\n\t\t\t\t<n1:Achternaam>a</n1:Achternaam>\n\t\t\t\t<n1:Voorvoegsel>a</n1:Voorvoegsel>\n\t\t\t\t<n1:Voorletters>a</n1:Voorletters>\n\t\t\t\t<n1:NaamInst>a</n1:NaamInst>\n\t\t\t</n1:NaamBegiftigde>\n\t\t</n1:Begiftigde>\n\t\t<n1:Schenker>\n\t\t\t<n1:BSNRSIN>000000000</n1:BSNRSIN>\n\t\t\t<n1:GebDatum>1957-08-13</n1:GebDatum>\n\t\t\t<n1:NaamSchenker>\n\t\t\t\t<n1:Achternaam>a</n1:Achternaam>\n\t\t\t\t<n1:Voorvoegsel>a</n1:Voorvoegsel>\n\t\t\t\t<n1:Voorletters>a</n1:Voorletters>\n\t\t\t\t<n1:NaamInst>a</n1:NaamInst>\n\t\t\t</n1:NaamSchenker>\n\t\t</n1:Schenker>\n\t</n1:Aangifte>\n</n1:Schenkbelasting>"
+}

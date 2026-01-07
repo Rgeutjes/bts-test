@@ -1,0 +1,10 @@
+# Readme
+## Om de testen werkend te krijgen moeten de volgende bestanden toegevoegd worden aan de Resource map:
+
+Deze bestanden staan in de .gitignore waardoor gebruikersnamen en wachtwoorden niet op git worden gezet.
+
+### Bestanden:
+
+- rf-mq-rest-api.resource
+- user-variables.resource
+

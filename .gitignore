@@ -1,0 +1,11 @@
+results/
+/.robotcode_cache/
+/.idea/
+/Resources/user-variables.resource
+/Resources/rf-mq-rest-api.resource
+/log.html
+/output.xml
+/report.html
+/interactive_console_output.xml
+Functionele-Testen/
+/Resources/input/Functionletest/
