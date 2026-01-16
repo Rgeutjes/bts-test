@@ -1,0 +1,79 @@
+
+      <xbrli:identifier scheme="www.belastingdienst.nl/identificatie">781109401</xbrli:identifier>
+    </xbrli:entity>
+    <xbrli:period>
+      <xbrli:startDate>2024-01-01</xbrli:startDate>
+      <xbrli:endDate>2024-12-31</xbrli:endDate>
+    </xbrli:period>
+  </xbrli:context>
+  <xbrli:unit id="EUR">
+    <xbrli:measure>iso4217:EUR</xbrli:measure>
+  </xbrli:unit>
+  <xbrli:unit id="PURE">
+    <xbrli:measure>xbrli:pure</xbrli:measure>
+  </xbrli:unit>
+  <bd-i:SoftwarePackageName contextRef="CD_nodim">BD-Voorbeeld</bd-i:SoftwarePackageName>
+  <bd-i:SoftwarePackageVersion contextRef="CD_nodim">1754604-VB-01</bd-i:SoftwarePackageVersion>
+  <bd-i:SoftwareVendorAccountNumber contextRef="CD_nodim">17546061</bd-i:SoftwareVendorAccountNumber>
+  <bd-i-ext1:ContactTelephoneNumber contextRef="CD_nodim">012-3456789</bd-i-ext1:ContactTelephoneNumber>
+  <bd-i-ext1:DonorDateOfBirth contextRef="CD_nodim">1946-07-12</bd-i-ext1:DonorDateOfBirth>
+  <bd-i-ext1:DonorIdentificationNumber contextRef="CD_nodim">781109395</bd-i-ext1:DonorIdentificationNumber>
+  <bd-i-ext1:DonorInitials contextRef="CD_nodim">B</bd-i-ext1:DonorInitials>
+  <bd-i-ext1:DonorSurname contextRef="CD_nodim">Alebeek</bd-i-ext1:DonorSurname>
+  <bd-i-ext1:RecipientDateOfBirth contextRef="CD_nodim">1967-07-14</bd-i-ext1:RecipientDateOfBirth>
+  <bd-i-ext1:RecipientInitials contextRef="CD_nodim">B</bd-i-ext1:RecipientInitials>
+  <bd-i-ext1:RecipientSurname contextRef="CD_nodim">Beers</bd-i-ext1:RecipientSurname>
+  <bd-i-ext1:SignatureDate contextRef="CD_nodim">2024-07-01</bd-i-ext1:SignatureDate>
+  <bd-t-ext1:GiftSpecification>
+    <bd-i-ext1:ExemptionAcquisitionTaxedByIncomeTax contextRef="CD_nodim">false</bd-i-ext1:ExemptionAcquisitionTaxedByIncomeTax>
+    <bd-i-ext1:ExemptionMoralObligation contextRef="CD_nodim">false</bd-i-ext1:ExemptionMoralObligation>
+    <bd-i-ext1:ExemptionPaymentToRelativesEmployee contextRef="CD_nodim">false</bd-i-ext1:ExemptionPaymentToRelativesEmployee>
+    <bd-i-ext1:GiftDate contextRef="CD_nodim">2024-06-12</bd-i-ext1:GiftDate>
+    <bd-i-ext1:GiftExemptionANBIOrSBBI contextRef="CD_nodim">false</bd-i-ext1:GiftExemptionANBIOrSBBI>
+    <bd-i-ext1:GiftExemptionByKingAndRelativesByMarriage contextRef="CD_nodim">false</bd-i-ext1:GiftExemptionByKingAndRelativesByMarriage>
+    <bd-i-ext1:GiftExemptionByStateProvinceOrMunicipal contextRef="CD_nodim">false</bd-i-ext1:GiftExemptionByStateProvinceOrMunicipal>
+    <bd-i-ext1:GiftExemptionDebtor contextRef="CD_nodim">false</bd-i-ext1:GiftExemptionDebtor>
+    <bd-i-ext1:GiftExemptionExpensiveStudyIncreased contextRef="CD_nodim">false</bd-i-ext1:GiftExemptionExpensiveStudyIncreased>
+    <bd-i-ext1:GiftExemptionOneOffIncreased contextRef="CD_nodim">false</bd-i-ext1:GiftExemptionOneOffIncreased>
+    <bd-i-ext1:GiftExtensionPartnerConceptIndication contextRef="CD_nodim">false</bd-i-ext1:GiftExtensionPartnerConceptIndication>
+    <bd-i-ext1:GiftMovablePropertyType contextRef="CD_nodim">verv</bd-i-ext1:GiftMovablePropertyType>
+    <bd-i-ext1:GiftMovablePropertyValue decimals="INF" contextRef="CD_nodim" unitRef="EUR">24000</bd-i-ext1:GiftMovablePropertyValue>
+    <bd-i-ext1:GiftRecipientDonorRelationCode contextRef="CD_nodim">120</bd-i-ext1:GiftRecipientDonorRelationCode>
+    <bd-i-ext1:GiftRevocableGiftIndication contextRef="CD_nodim">false</bd-i-ext1:GiftRevocableGiftIndication>
+    <bd-i-ext1:GiftTaxPayerIndication contextRef="CD_nodim">false</bd-i-ext1:GiftTaxPayerIndication>
+  </bd-t-ext1:GiftSpecification>
+  <bd-t-ext1:GiftSpecification>
+    <bd-i-ext1:BusinessName contextRef="CD_nodim">Buurman &amp; Buurman</bd-i-ext1:BusinessName>
+    <bd-i-ext1:BusinessSuccessionAgreementConditionalExcemptionRequestIndication contextRef="CD_nodim">true</bd-i-ext1:BusinessSuccessionAgreementConditionalExcemptionRequestIndication>
+    <bd-i-ext1:BusinessSuccessionAgreementConditionalExcemptionValue decimals="INF" contextRef="CD_nodim" unitRef="EUR">1809901</bd-i-ext1:BusinessSuccessionAgreementConditionalExcemptionValue>
+    <bd-i-ext1:BusinessSuccessionAgreementDemandForPosessionSatisfiedIndication contextRef="CD_nodim">true</bd-i-ext1:BusinessSuccessionAgreementDemandForPosessionSatisfiedIndication>
+    <bd-i-ext1:BusinessSuccessionAgreementObjectiveBusinessGoingConcernValue decimals="INF" contextRef="CD_nodim" unitRef="EUR">2000000</bd-i-ext1:BusinessSuccessionAgreementObjectiveBusinessGoingConcernValue>
+    <bd-i-ext1:BusinessSuccessionAgreementObjectiveBusinessLiquidationValue decimals="INF" contextRef="CD_nodim" unitRef="EUR">1000000</bd-i-ext1:BusinessSuccessionAgreementObjectiveBusinessLiquidationValue>
+    <bd-i-ext1:BusinessSuccessionAgreementObjectiveCompanyDeferredIncomeTaxTransferredPartValue decimals="INF" contextRef="CD_nodim" unitRef="EUR">9505</bd-i-ext1:BusinessSuccessionAgreementObjectiveCompanyDeferredIncomeTaxTransferredPartValue>
+    <bd-i-ext1:BusinessSuccessionAgreementObjectiveCompanyTransferredPartValue decimals="INF" contextRef="CD_nodim" unitRef="EUR">2000000</bd-i-ext1:BusinessSuccessionAgreementObjectiveCompanyTransferredPartValue>
+    <bd-i-ext1:BusinessSuccessionAgreementObjectiveCompanyTransferredValueDenominator decimals="INF" contextRef="CD_nodim" unitRef="PURE">5</bd-i-ext1:BusinessSuccessionAgreementObjectiveCompanyTransferredValueDenominator>
+    <bd-i-ext1:BusinessSuccessionAgreementObjectiveCompanyTransferredValueNumerator decimals="INF" contextRef="CD_nodim" unitRef="PURE">4</bd-i-ext1:BusinessSuccessionAgreementObjectiveCompanyTransferredValueNumerator>
+    <bd-i-ext1:ExemptionAcquisitionTaxedByIncomeTax contextRef="CD_nodim">false</bd-i-ext1:ExemptionAcquisitionTaxedByIncomeTax>
+    <bd-i-ext1:ExemptionMoralObligation contextRef="CD_nodim">false</bd-i-ext1:ExemptionMoralObligation>
+    <bd-i-ext1:ExemptionPaymentToRelativesEmployee contextRef="CD_nodim">false</bd-i-ext1:ExemptionPaymentToRelativesEmployee>
+    <bd-i-ext1:GiftBusinessLegalForm contextRef="CD_nodim">vof</bd-i-ext1:GiftBusinessLegalForm>
+    <bd-i-ext1:GiftBusinessTransferredPartPurchasePrice decimals="INF" contextRef="CD_nodim" unitRef="EUR">0</bd-i-ext1:GiftBusinessTransferredPartPurchasePrice>
+    <bd-i-ext1:GiftBusinessTransferredPartValue decimals="INF" contextRef="CD_nodim" unitRef="EUR">2000000</bd-i-ext1:GiftBusinessTransferredPartValue>
+    <bd-i-ext1:GiftDate contextRef="CD_nodim">2024-06-12</bd-i-ext1:GiftDate>
+    <bd-i-ext1:GiftDeferredTaxTransferredBusinessPart decimals="INF" contextRef="CD_nodim" unitRef="EUR">100000</bd-i-ext1:GiftDeferredTaxTransferredBusinessPart>
+    <bd-i-ext1:GiftExemptionANBIOrSBBI contextRef="CD_nodim">false</bd-i-ext1:GiftExemptionANBIOrSBBI>
+    <bd-i-ext1:GiftExemptionByKingAndRelativesByMarriage contextRef="CD_nodim">false</bd-i-ext1:GiftExemptionByKingAndRelativesByMarriage>
+    <bd-i-ext1:GiftExemptionByStateProvinceOrMunicipal contextRef="CD_nodim">false</bd-i-ext1:GiftExemptionByStateProvinceOrMunicipal>
+    <bd-i-ext1:GiftExemptionDebtor contextRef="CD_nodim">false</bd-i-ext1:GiftExemptionDebtor>
+    <bd-i-ext1:GiftExemptionExpensiveStudyIncreased contextRef="CD_nodim">false</bd-i-ext1:GiftExemptionExpensiveStudyIncreased>
+    <bd-i-ext1:GiftExemptionOneOffIncreased contextRef="CD_nodim">false</bd-i-ext1:GiftExemptionOneOffIncreased>
+    <bd-i-ext1:GiftExtensionPartnerConceptIndication contextRef="CD_nodim">false</bd-i-ext1:GiftExtensionPartnerConceptIndication>
+    <bd-i-ext1:GiftPreservedAssessmentIndication contextRef="CD_nodim">false</bd-i-ext1:GiftPreservedAssessmentIndication>
+    <bd-i-ext1:GiftRecipientDonorRelationCode contextRef="CD_nodim">120</bd-i-ext1:GiftRecipientDonorRelationCode>
+    <bd-i-ext1:GiftRevocableGiftIndication contextRef="CD_nodim">false</bd-i-ext1:GiftRevocableGiftIndication>
+    <bd-i-ext1:GiftTaxPayerIndication contextRef="CD_nodim">false</bd-i-ext1:GiftTaxPayerIndication>
+    <bd-i-ext1:PremeditationHasTakenPlaceIndication contextRef="CD_nodim">false</bd-i-ext1:PremeditationHasTakenPlaceIndication>
+    <bd-i-ext1:RequestAppliancePassOverSchemeIncomeTaxBusinessIndication contextRef="CD_nodim">true</bd-i-ext1:RequestAppliancePassOverSchemeIncomeTaxBusinessIndication>
+  </bd-t-ext1:GiftSpecification>
+  <bd-i-ext1:DonationPreviouslyIndication contextRef="CD_nodim">false</bd-i-ext1:DonationPreviouslyIndication>
+</xbrli:xbrl>

@@ -9,8 +9,8 @@ Resource          master.resource
 
 &{REST_API}
 ...    login_alias=API-REST-LOGIN
-...    base_url=ntb
+...    base_url=http://localhost:8080/
 ...    expected_responsecode_login=200
  
 &{ENDPOINT}
-...    validatexml=/api/bts
+...    bts=api/validate
